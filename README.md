@@ -1,2 +1,5 @@
-# dropzone
-Dropzone — browser 3D arena shooter (built game, served by GitHub Pages)
+# Dropzone
+
+A browser 3D arena shooter. **Play: https://acark.github.io/dropzone/**
+
+This repository holds only the built game that GitHub Pages serves.
